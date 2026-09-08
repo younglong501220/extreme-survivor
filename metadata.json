@@ -1,0 +1,6 @@
+{
+  "name": "極限倖存者 - Vampire Survivors Mini",
+  "description": "2D 俯視角 Roguelite 倖存者遊戲，具備 3 分鐘大型 Boss 彈幕戰、多樣化武器庫（迴旋鏢、滾地炸彈、落雷）、0.2 秒無敵衝刺與升級三選一系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
