@@ -55,7 +55,7 @@ function createPixelCanvas(
   return { canvas, width: canvas.width, height: canvas.height };
 }
 
-// 1. PLAYER (Vampire Hunter - Belmont Style)
+// 1. PLAYER (Monster Hunter - original)
 // Palette:
 const playerPalette: Record<string, string> = {
   K: '#0f172a', // Outline

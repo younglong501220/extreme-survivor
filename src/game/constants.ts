@@ -20,7 +20,7 @@ export const INITIAL_PLAYER: Player = {
   bulletSpeed: 460,
   bulletPiercing: 1,
 
-  // Aura (Garlic / Holy Water)
+  // Aura (Aura / Holy Water)
   auraRadius: 50,
   auraDamage: 6,
   auraTimer: 0,

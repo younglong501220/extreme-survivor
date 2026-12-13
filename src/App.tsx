@@ -25,7 +25,7 @@ import { PauseModal } from './components/PauseModal';
 import { HelpModal } from './components/HelpModal';
 import { VirtualJoystick } from './components/VirtualJoystick';
 
-const LOCAL_STORAGE_KEY = 'vampire_survivors_best_record';
+const LOCAL_STORAGE_KEY = 'extreme_survivor_best_record';
 
 export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
